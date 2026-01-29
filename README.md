@@ -1,0 +1,2 @@
+# servidormine
+server de mine
